@@ -45,7 +45,16 @@ The dashboard includes 3 pages:
 2. **Customer & Retention** — repeat purchase rate, review scores and customer distribution by state
 3. **Delivery & Seller Performance** — delivery delay by state, top sellers by revenue, payment type distribution
 
-*(Add your dashboard screenshots here, e.g.: `![Executive Overview](screenshots/page1.png)`)*
+## Dashboard Screenshots
+
+### Executive Overview
+![Executive Overview](page1_executive_overview.png)
+
+### Customer & Retention
+![Customer & Retention](page2_customer_retention.png)
+
+### Delivery & Seller Performance
+![Delivery & Seller Performance](page3_delivery_seller_performance.png)
 
 ## Files in This Repo
 
